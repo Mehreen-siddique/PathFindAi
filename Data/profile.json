@@ -1,0 +1,46 @@
+{
+  "name": "Mehreen Siddique",
+  "location": "Islamabad, Pakistan",
+  "open_to_remote": true,
+  "years_of_experience": "1",
+  "education": [
+    {
+      "degree": "Bachelors in Computer Science",
+      "institution": "University in Islamabad",
+      "graduation_year": "2023"
+    }
+  ],
+  "target_roles": [
+    "NLP Engineer",
+    "ML Engineer",
+    "LLM Engineer",
+    "AI Automation Engineer"
+  ],
+  "target_industries": [
+    "Legal-tech",
+    "AI/ML Startups",
+    "Fintech",
+    "NLP-focused product companies"
+  ],
+  "summary": "AI/ML Engineer specializing in NLP and LLMs with experience deploying models to production.",
+  "projects": [
+    {
+      "title": "Urdu Sentiment Analysis",
+      "description": "A deployed NLP model for low-resource Urdu text classification.",
+      "tech_stack": ["HuggingFace Transformers", "Python", "NLP"],
+      "impact": "Enabled sentiment tracking for low-resource language with high accuracy in production.",
+      "use_when": ["NLP roles", "Text classification tasks", "Low-resource language requirements"]
+    },
+    {
+      "title": "PK Legal Assistant",
+      "description": "A deployed RAG-based conversational LLM for Pakistani legal queries.",
+      "tech_stack": ["RAG", "LLMs", "Python", "Vector Databases"],
+      "impact": "Provided an interactive AI assistant for quickly navigating legal documentation.",
+      "use_when": ["LLM Engineer roles", "RAG systems", "Legal-tech industries"]
+    }
+  ],
+  "skills": ["Python", "NLP", "LLMs", "RAG", "HuggingFace", "Machine Learning"],
+  "tone_preference": "Confident, concise, zero buzzwords",
+  "message_length_words": "80-100",
+  "cta_preference": "Ask for a short chat or referral"
+}
